@@ -1,0 +1,4 @@
+{"name":"fridge-manager","version":"1.0.0","type":"module","private":true,
+ "description":"冰箱管家：本地 VisionPsy2 识别食材，按保质期排先吃顺序，照片不出设备",
+ "scripts":{"start":"node server.mjs","recognize":"node recognize.mjs"},
+ "dependencies":{"@qvac/sdk":"^0.24.0"}}
